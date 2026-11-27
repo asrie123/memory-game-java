@@ -9,9 +9,9 @@ public class amthang{
 
     public amthang() {
 
-        clipMain = loadMusic("D://Javacode/Memory/hs_q1.wav");
-        clipTrue = loadMusic("D://Javacode/Memory/true.wav");
-        clipWin = loadMusic("D://Javacode/Memory/bigwin.wav");
+        clipMain = loadMusic(xaobai.resolveAsset("audio/hs_q1.wav"));
+        clipTrue = loadMusic(xaobai.resolveAsset("audio/true.wav"));
+        clipWin = loadMusic(xaobai.resolveAsset("audio/bigwin.wav"));
     }
 
     public Clip loadMusic(String filepath) {

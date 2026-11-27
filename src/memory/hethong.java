@@ -53,7 +53,7 @@ public class hethong extends ui implements ActionListener {
                         ImageIcon icon = new ImageIcon(xaobai.dsAnh.get(i));
                         thebai[i].setIcon(xaobai.resizeIcon(icon, w, h));
                     } else {
-                        ImageIcon icon = new ImageIcon("D:\\anh_yugioh\\mat_sau_ver2.jpg");
+                        ImageIcon icon = new ImageIcon(xaobai.resolveAsset("mat_sau_ver2.jpg"));
                         thebai[i].setIcon(xaobai.resizeIcon(icon, w, h));
                     }
                 }
@@ -78,7 +78,7 @@ public class hethong extends ui implements ActionListener {
             opened[i] = false;
             xaobai.edit[i] = true;
             failcount[i]=0;
-            ImageIcon back = new ImageIcon("D:\\anh_yugioh\\mat_sau_ver2.jpg");
+            ImageIcon back = new ImageIcon(xaobai.resolveAsset("mat_sau_ver2.jpg"));
             thebai[i].setIcon(
                     xaobai.resizeIcon(back, (getHeight()-140)/4, (getHeight()-160)/4)
             );

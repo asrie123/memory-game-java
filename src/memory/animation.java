@@ -20,6 +20,9 @@ public class animation {
         if (width <= 0) {
             width = 1;
         }
+        if (height <= 0) {
+            height = 1;
+        }
         Image img = icon.getImage();
         Image newImg = img.getScaledInstance(width, height, Image.SCALE_SMOOTH);
         return new ImageIcon(newImg);
@@ -32,7 +35,7 @@ public class animation {
             public void actionPerformed(ActionEvent e) {
 
                 up_width = width - (width/4 * dem);
-                anh = resizeIcon(new ImageIcon("D:\\anh_yugioh\\mat_sau_ver2.jpg"),up_width, height);
+                anh = resizeIcon(new ImageIcon(xaobai.resolveAsset("mat_sau_ver2.jpg")),up_width, height);
                 dem = dem + 1;
                 thebai.setIcon(anh);
                 if (up_width <= 0) {
@@ -84,7 +87,7 @@ public class animation {
                     up_width = width;
                     baiup.stop();
                 }
-                anh = resizeIcon(new ImageIcon("D:\\anh_yugioh\\mat_sau_ver2.jpg"), up_width, height);
+                anh = resizeIcon(new ImageIcon(xaobai.resolveAsset("mat_sau_ver2.jpg")), up_width, height);
                 thebai.setIcon(anh);
             }
         });
